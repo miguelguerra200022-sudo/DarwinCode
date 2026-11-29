@@ -2370,3 +2370,21 @@ Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✗ ✗ ✗ �
 Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
 --------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+230s
+Generación: 101068 | Evaluaciones Totales: 303204000
+Dígitos Analizados: 20 | Aciertos Totales: 16/20 (80.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 10 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = (((BitwiseAnd(Gcd(ModPow(Power(10.00, n), 3.31, n), 3.14), ModPow(Gcd(Power(10.00, n), 10.00), 10.00, (BitwiseAnd((ModPow(Gcd(Power(10.00, n), 10.00), 4.16, Power(10.00, n)) + ((n * 995.59) / (Gcd(ModPow(Power(10.00, n), 3.31, n), 3.14) / 4.16))), n) - ModPow(Gcd(Power(10.00, n), 10.00), 4.16, Power(10.00, n))))) + ((((3.14 * ModPow(3.31, ModPow((BitwiseAnd((ModPow(Gcd(Power(10.00, n), 10.00), 4.16, Power(10.00, n)) + ((n * 995.59) / (Gcd(ModPow(Power(10.00, n), 3.31, n), 3.14) / 4.16))), n) - ModPow(Gcd(Power(10.00, n), 10.00), 4.16, Power(10.00, n))), n, Power(10.00, n)), 3.14)) + ModPow(Gcd(Power(10.00, n), 10.00), 10.00, (BitwiseAnd((ModPow(Gcd(Power(10.00, n), 10.00), 4.16, Power(10.00, n)) + ((n * 995.59) / (Gcd(ModPow(Power(10.00, n), 3.31, n), 3.14) / 4.16))), n) - ModPow(Gcd(Power(10.00, n), 10.00), 4.16, Power(10.00, n))))) / ModPow(Power(10.00, n), 3.31, n)) + ((abs(BitwiseOr(Power(10.00, n), ModPow((BitwiseAnd((ModPow(Gcd(Power(10.00, n), 10.00), 4.16, Power(10.00, n)) + ((n * 995.59) / (Gcd(ModPow(Power(10.00, n), 3.31, n), 3.14) / 4.16))), n) - ModPow(Gcd(Power(10.00, n), 10.00), 4.16, Power(10.00, n))), n, Power(10.00, n)))) - 3.31) * 3.14))) + 10.00) - 10.00)
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 2, 8, 9, 7, 0, 3, 8, 4, 8, 4]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✓ ✓ ✓ ✗ ✓ ✗ ✗ ✓ ✓
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
