@@ -2676,3 +2676,39 @@ Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ �
 Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
 --------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+512s
+Generación: 243263 | Evaluaciones Totales: 729789000
+Dígitos Analizados: 20 | Aciertos Totales: 16/20 (80.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 14 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = BitwiseXor(((BitwiseXor(Max(Max(((ModPow(Floor(((sin(997.29) * 9.47) + Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.21, n))))), n, 997.29) * Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.21, n)))) * (n - 9.47)), BitwiseAnd(cos((n - 9.47)), ((sin(997.29) * 9.47) + Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.21, n)))))), BitwiseAnd(BitwiseAnd(BitwiseXor(ModPow(997.29, sin(997.29), Max(((ModPow(Floor(((sin(997.29) * 9.47) + Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.21, n))))), n, 997.29) * Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.21, n)))) * (n - 9.47)), BitwiseAnd(cos((n - 9.47)), ((sin(997.29) * 9.47) + Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.21, n))))))), ((ModPow(Floor(((sin(997.29) * 9.47) + Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.21, n))))), n, 997.29) * Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.21, n)))) * (n - 9.47))), BitwiseAnd(cos((n - 9.47)), ((sin(997.29) * 9.47) + Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.21, n)))))), sin(BitwiseAnd(-4.21, n)))), ModPow(Floor(((sin(997.29) * 9.47) + Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.21, n))))), n, 997.29)) - 3.14) * 3.14), Tanh(sin(BitwiseAnd(-4.21, n))))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 1, 1, 2, 2, 8, 3]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✓ ✗ ✓ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+591s
+Generación: 272293 | Evaluaciones Totales: 816879000
+Dígitos Analizados: 20 | Aciertos Totales: 17/20 (85.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 15 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = BitwiseXor(((BitwiseXor(Max(Max(((ModPow(Floor(((sin(997.29) * 9.47) + Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.33, n))))), n, 997.29) * Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.33, n)))) * (n - 9.47)), BitwiseAnd(cos((n - 9.47)), ((sin(997.29) * 9.47) + Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.33, n)))))), BitwiseAnd(BitwiseAnd(BitwiseXor(Exp(Exp(3.14)), ((ModPow(Floor(((sin(997.29) * 9.47) + Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.33, n))))), n, 997.29) * Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.33, n)))) * (n - 9.47))), (sin(997.29) * 9.47)), sin(BitwiseAnd(-4.33, n)))), ModPow(Floor(((sin(997.29) * 9.47) + Power(BitwiseAnd((9.47 - (n - 9.47)), n), sin(BitwiseAnd(-4.33, n))))), n, 997.29)) - 3.14) * 3.14), Tanh(sin(BitwiseAnd(-4.33, n))))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 6, 2, 2, 8, 3]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✓ ✗ ✓ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
