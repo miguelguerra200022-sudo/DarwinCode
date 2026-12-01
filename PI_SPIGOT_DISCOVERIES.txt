@@ -2946,3 +2946,39 @@ Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✓ ✗ ✗ ✗ ✗ �
 Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
 --------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+530s
+Generación: 280256 | Evaluaciones Totales: 840768000
+Dígitos Analizados: 20 | Aciertos Totales: 11/20 (55.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 8 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = BitwiseOr(BitwiseOr(Max(Power(ModPow((ModPow(9.90, n, 997.35) * 3.13), BitwiseOr(Gcd(BitwiseOr(Floor(Sinh(Floor((ModPow(9.90, n, 997.35) * 3.13)))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 997.35) * 3.13))) * ModPow(9.90, n, 997.35)), n)), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 997.35) * 3.13))) * ModPow(9.90, n, 997.35)), n)), (ModPow(9.90, n, 997.35) * 3.13)), (BitwiseOr(Gcd(BitwiseOr(Floor(Sinh(Floor((ModPow(9.90, n, 997.35) * 3.13)))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 997.35) * 3.13))) * ModPow(9.90, n, 997.35)), n)), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 997.35) * 3.13))) * ModPow(9.90, n, 997.35)), n)), (ModPow(9.90, n, 997.35) * 3.13)) * (ModPow(Floor((ModPow(9.90, n, 997.35) * 3.13)), 3.13, 3.13) * Floor((ModPow(9.90, n, 997.35) * 3.13))))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 997.35) * 3.13))) * ModPow(9.90, n, 997.35)), n)), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 997.35) * 3.13))) * ModPow(9.90, n, 997.35)), n)), Power(ModPow((ModPow(9.90, n, 997.35) * 3.13), BitwiseOr(Gcd(BitwiseOr(Floor(Sinh(Floor((ModPow(9.90, n, 997.35) * 3.13)))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 997.35) * 3.13))) * ModPow(9.90, n, 997.35)), n)), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 997.35) * 3.13))) * ModPow(9.90, n, 997.35)), n)), (ModPow(9.90, n, 997.35) * 3.13)), (BitwiseOr(Gcd(BitwiseOr(Floor(Sinh(Floor((ModPow(9.90, n, 997.35) * 3.13)))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 997.35) * 3.13))) * ModPow(9.90, n, 997.35)), n)), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 997.35) * 3.13))) * ModPow(9.90, n, 997.35)), n)), (ModPow(9.90, n, 997.35) * 3.13)) * (ModPow(Floor((ModPow(9.90, n, 997.35) * 3.13)), 3.13, 3.13) * Floor((ModPow(9.90, n, 997.35) * 3.13))))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 997.35) * 3.13))) * ModPow(9.90, n, 997.35)), n))), Floor((ModPow(9.90, n, 997.35) * 3.13)))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 7, 3, 7, 9, 1, 4, 9, 6, 7, 7, 8, 3]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✓ ✗ ✗ ✗ ✗ ✓ ✗ ✗ ✗ ✓ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+530s
+Generación: 280273 | Evaluaciones Totales: 840819000
+Dígitos Analizados: 20 | Aciertos Totales: 11/20 (55.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 10 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = BitwiseOr(BitwiseOr(Max(Power(ModPow((ModPow(9.90, n, 996.76) * 3.13), BitwiseOr(Gcd(BitwiseOr(Floor(Sinh(Floor((ModPow(9.90, n, 996.76) * 3.13)))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 996.76) * 3.13))) * ModPow(9.90, n, 996.76)), n)), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 996.76) * 3.13))) * ModPow(9.90, n, 996.76)), n)), (ModPow(9.90, n, 996.76) * 3.13)), (n * (ModPow(BitwiseOr(Floor(Sinh(Floor((ModPow(9.90, n, 996.76) * 3.13)))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 996.76) * 3.13))) * ModPow(9.90, n, 996.76)), n)), (ModPow(9.90, n, 996.76) * 3.13), n) * Floor((ModPow(9.90, n, 996.76) * 3.13))))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 996.76) * 3.13))) * ModPow(9.90, n, 996.76)), n)), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 996.76) * 3.13))) * ModPow(9.90, n, 996.76)), n)), Power(ModPow((ModPow(9.90, n, 996.76) * 3.13), BitwiseOr(Gcd(BitwiseOr(Floor(Sinh(Floor((ModPow(9.90, n, 996.76) * 3.13)))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 996.76) * 3.13))) * ModPow(9.90, n, 996.76)), n)), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 996.76) * 3.13))) * ModPow(9.90, n, 996.76)), n)), (ModPow(9.90, n, 996.76) * 3.13)), (n * (ModPow(BitwiseOr(Floor(Sinh(Floor((ModPow(9.90, n, 996.76) * 3.13)))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 996.76) * 3.13))) * ModPow(9.90, n, 996.76)), n)), (ModPow(9.90, n, 996.76) * 3.13), n) * Floor((ModPow(9.90, n, 996.76) * 3.13))))), Gcd((BitwiseOr(n, Floor((ModPow(9.90, n, 996.76) * 3.13))) * ModPow(9.90, n, 996.76)), n))), Floor((ModPow(9.90, n, 996.76) * 3.13)))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 7, 9, 1, 6, 7, 0, 4, 9, 8, 3]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✓ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
