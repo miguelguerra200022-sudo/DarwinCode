@@ -598276,3 +598276,133 @@ Fórmula Candidata:
 f(u, v) = sin(((((((Cosh(u) * sin(Cosh(u))) * sin(Cosh(u))) * ((Cosh(u) * sin(Cosh(u))) * sin(Cosh(u)))) * u) + v) / (Cosh(u) * sin(Cosh(u)))))
 --------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+9837s | Generación: 228 | Evaluaciones Totales: 13148414250
+Precisión Alcanzada: 79.07%
+Fórmula Candidata:
+f(x) = ((Tanh((abs(4.00) * x)) * sin(Exp(x))) * sin(Exp(x)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+9837s | Generación: 263 | Evaluaciones Totales: 13148493000
+Precisión Alcanzada: 82.64%
+Fórmula Candidata:
+f(x) = ((Tanh((abs((4.06 / sin(Exp(x)))) * x)) * sin(Exp(x))) * sin(Exp(x)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+9843s | Generación: 46 | Evaluaciones Totales: 13159206450
+Precisión Alcanzada: 75.19%
+Fórmula Candidata:
+f(u, v) = Tanh(Sinh((Sinh(Sinh(v)) + u)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+9844s | Generación: 934 | Evaluaciones Totales: 13160272050
+Precisión Alcanzada: 89.33%
+Fórmula Candidata:
+f(u, v) = Tanh(Sinh(Min(sqrt((Max(Max(Floor(u), Sinh(v)), Sinh(Sinh(v))) + u)), (Max(Max(Floor(u), Sinh(v)), Sinh(Sinh(v))) + u))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+9844s | Generación: 1037 | Evaluaciones Totales: 13160395650
+Precisión Alcanzada: 95.47%
+Fórmula Candidata:
+f(u, v) = Tanh(Sinh(Min(sqrt(1.27), (Max(Tanh(v), Sinh(Sinh(Modulo(v, Floor(u))))) + u))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+9881s | Generación: 1033 | Evaluaciones Totales: 13207975500
+Precisión Alcanzada: 75.02%
+Fórmula Candidata:
+f(x) = IfElse(GreaterThan(sqrt(abs((abs(Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))))), 0.97), IfElse(GreaterThan(sqrt(abs((abs(Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))))), 0.97), IfElse(GreaterThan(IfElse(GreaterThan(sqrt(abs((abs(Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))))), 0.97), Sinh(x), x), IfElse(GreaterThan(sqrt(abs((abs(Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))))), 0.97), Sinh(x), x)), Sinh((Sinh(Sinh(x)) * 0.97)), cos((IfElse(GreaterThan(sqrt(abs((abs(Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))))), 0.97), Sinh(x), x) * Sinh(Sinh(x))))), Sinh(Sinh(x))), sqrt(abs((abs(Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(Sinh(IfElse(LessThan(x, abs(Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))), Tanh(Tanh(Sinh(Sinh(x)))), Sinh((0.97 * (Sinh(Sinh(x)) * 0.97))))))))))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+9893s | Generación: 4234 | Evaluaciones Totales: 13215177750
+Precisión Alcanzada: 84.05%
+Fórmula Candidata:
+f(x) = IfElse(GreaterThan(sqrt(abs((Tanh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97))))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh((Sinh(Sinh(x)) * 0.97))), Sinh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97)))))))))), 0.97), IfElse(GreaterThan(Sinh(Sinh(x)), IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh((Sinh(Sinh(x)) * 0.97))), Sinh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97))))))), IfElse(GreaterThan(Ln(sqrt(abs((Tanh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97))))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh((Sinh(Sinh(x)) * 0.97))), Sinh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97))))))))))), IfElse(GreaterThan(sqrt(abs((Tanh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97))))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh((Sinh(Sinh(x)) * 0.97))), Sinh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97)))))))))), 0.97), Sinh(x), Sinh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97))))))), 5.04, cos((IfElse(GreaterThan(sqrt(abs((Tanh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97))))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh((Sinh(Sinh(x)) * 0.97))), Sinh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97)))))))))), 0.97), Sinh(x), Sinh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97)))))) * Sinh(Sinh(x))))), Sinh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97)))))), sqrt(abs((Tanh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97))))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh((Sinh(Sinh(x)) * 0.97))), Sinh(IfElse(LessThan(x, (Sinh(Sinh(x)) * 0.97)), Sinh(x), Sinh(((Tanh(((Sinh(Sinh(x)) * 0.97) * 5.04)) + Sinh(Sinh(x))) * (Sinh(Sinh(x)) * 0.97)))))))))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+9893s | Generación: 4254 | Evaluaciones Totales: 13215222750
+Precisión Alcanzada: 87.78%
+Fórmula Candidata:
+f(x) = IfElse(GreaterThan(sqrt(abs((Tanh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97)))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97))))))))), 0.97), IfElse(GreaterThan(Sinh(Sinh(x)), IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97)))))), IfElse(GreaterThan(Ln(sqrt(abs((Tanh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97)))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97)))))))))), IfElse(GreaterThan(sqrt(abs((Tanh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97)))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97))))))))), 0.97), Sinh(x), Sinh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97)))))), 5.04, cos((IfElse(GreaterThan(sqrt(abs((Tanh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97)))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97))))))))), 0.97), Sinh(x), Sinh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97))))) * Sinh(Sinh(x))))), Sinh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97))))), sqrt(abs((Tanh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97)))) + Sinh(IfElse(GreaterThan((Sinh(Sinh(x)) * 0.97), Sinh(x)), Tanh(Tanh(Sinh(Sinh(x)))), Sinh(IfElse(LessThan(Tanh(Sinh(x)), (Sinh(Sinh(x)) * 0.97)), Sinh(x), ((Tanh((Tanh(Sinh(Sinh(x))) * 5.04)) + Tanh((Sinh(Sinh(x)) * 0.97))) * (Sinh(Sinh(x)) * 0.97))))))))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+9896s | Generación: 392 | Evaluaciones Totales: 13217371650
+Precisión Alcanzada: 78.71%
+Fórmula Candidata:
+f(u, v) = sin(Sinh(sin((Sinh(Sinh(v)) + u))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+9897s | Generación: 1214 | Evaluaciones Totales: 13218358050
+Precisión Alcanzada: 83.73%
+Fórmula Candidata:
+f(u, v) = sin(Sinh(Tanh(Sinh((Max(sin(Sinh(u)), Sinh(Sinh(u))) + v)))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+9897s | Generación: 1729 | Evaluaciones Totales: 13218976050
+Precisión Alcanzada: 89.73%
+Fórmula Candidata:
+f(u, v) = sin(Sinh(Tanh(Sinh((Max(Tanh(sin(Tanh(Ln(v)))), Sinh(Sinh(u))) + v)))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+9941s | Generación: 51 | Evaluaciones Totales: 13274712450
+Precisión Alcanzada: 77.56%
+Fórmula Candidata:
+f(u, v) = Tanh((Sinh(Sinh(u)) + v))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+9941s | Generación: 158 | Evaluaciones Totales: 13274840850
+Precisión Alcanzada: 90.62%
+Fórmula Candidata:
+f(u, v) = Tanh((Sinh(Sinh(v)) + Sinh(Sinh(u))))
+--------------------------------------------------------------------------------
+
