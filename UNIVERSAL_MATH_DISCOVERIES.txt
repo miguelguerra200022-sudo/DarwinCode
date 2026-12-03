@@ -662266,3 +662266,73 @@ Fórmula Candidata:
 f(u, v) = Min(sin(Max(Min(1.03, Tanh((Sinh(Max(sin((Sinh(v) - 1.03)), Sinh(u))) + v))), (Sinh(Max(sin((Sinh(v) - 1.03)), Sinh(u))) + v))), (Tanh((Sinh(Max(sin((Sinh(v) - 1.03)), Sinh(u))) + v)) * 1.03))
 --------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+14045s | Generación: 468 | Evaluaciones Totales: 19583293200
+Precisión Alcanzada: 75.78%
+Fórmula Candidata:
+f(x) = sin((Sinh(Power(x, 0.86)) + (Min(Min(sin(Sinh(x)), 0.84), x) + x)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+14047s | Generación: 2138 | Evaluaciones Totales: 19587050700
+Precisión Alcanzada: 79.85%
+Fórmula Candidata:
+f(x) = Min(Power(0.84, x), sin((Sinh(Power(x, 0.84)) + (Min(Power(Sinh(sin(0.84)), 1.10), x) + x))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14053s | Generación: 231 | Evaluaciones Totales: 19593767400
+Precisión Alcanzada: 76.93%
+Fórmula Candidata:
+f(u, v) = sin(Min(sqrt((u + Modulo(u, 1.61))), (Sinh(v) + Modulo(u, 1.61))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14053s | Generación: 251 | Evaluaciones Totales: 19593791400
+Precisión Alcanzada: 81.42%
+Fórmula Candidata:
+f(u, v) = sin(Min(sqrt((Tanh(Modulo(u, 1.45)) + Modulo(u, 1.45))), (Sinh(Sinh(v)) + Modulo(u, 1.45))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+14089s | Generación: 482 | Evaluaciones Totales: 19641074700
+Precisión Alcanzada: 75.06%
+Fórmula Candidata:
+f(x) = (Tanh(Min(sin(sin(sin(sin(sin(sin((Cosh(Modulo(sin(x), sin(sin(Tanh(x))))) - x))))))), Tanh(abs(Min(sin(sin(sin(Tanh(x)))), sin(Tanh(sin(0.35)))))))) / Tanh(sin(0.35)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14105s | Generación: 120 | Evaluaciones Totales: 19651384200
+Precisión Alcanzada: 79.05%
+Fórmula Candidata:
+f(u, v) = sin(((cos(Sinh(u)) * v) + Sinh(u)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14105s | Generación: 181 | Evaluaciones Totales: 19651457400
+Precisión Alcanzada: 84.65%
+Fórmula Candidata:
+f(u, v) = sin((Sinh(Sinh(Sinh((cos(Sinh(Sinh(Sinh(u)))) * v)))) + Sinh(u)))
+--------------------------------------------------------------------------------
+
