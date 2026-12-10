@@ -1044346,3 +1044346,193 @@ Fórmula Candidata:
 f(u, v) = sin((Tanh(Max(BitwiseOr(0.39, Tanh(Tanh(sin(sin(Ln(sin(Ln(sin((0.39 + Ln(v))))))))))), sin(sin(sin(v))))) + Max((Tanh(Tanh(sin(sin(Ln(sin(Ln(sin((0.39 + Ln(v)))))))))) + Tanh(Max(BitwiseOr(0.39, Tanh(Tanh(sin(sin(Ln(sin(Ln(sin((0.39 + Ln(v))))))))))), sin(sin(sin(v)))))), u)))
 --------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Sucesión de Fibonacci y Ley Cerrada de Binet F(n)
+Rama: Ecuaciones en Diferencias Finitas y Razón Áurea
+Tiempo: T+14697s | Generación: 528 | Evaluaciones Totales: 20005351350
+Precisión Alcanzada: 100.00%
+Fórmula Candidata:
+f(n) = BitwiseOr(((sqrt(n) + Power(abs((Ln((Max(sqrt(1.49), n) - 1.49)) - (Max(sqrt(1.49), n) - 1.49))), Ln((Max(sqrt(1.49), n) - 1.49)))) - cos((0.82 + (Ln((Max(sqrt(1.49), n) - 1.49)) - (Max(sqrt(1.49), n) - 1.49))))), ((sqrt(n) + Power(abs((Ln((Max(sqrt(1.49), n) - 1.49)) - (Max(sqrt(1.49), n) - 1.49))), Ln((Max(sqrt(1.49), n) - 1.49)))) - cos((0.82 + (Ln((Max(sqrt(1.49), n) - 1.49)) - (Max(sqrt(1.49), n) - 1.49))))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+14704s | Generación: 310 | Evaluaciones Totales: 20014098450
+Precisión Alcanzada: 77.30%
+Fórmula Candidata:
+f(x) = Min(Power(0.98, 3.00), sin((Power(Min(Power(0.98, 3.00), Sinh(x)), Power(0.98, 3.00)) + (x + x))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+14708s | Generación: 2334 | Evaluaciones Totales: 20018652450
+Precisión Alcanzada: 91.64%
+Fórmula Candidata:
+f(x) = Min(Power((Min(Min(Min(Sinh(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24)))), x), sin(Min(Power(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))), 0.98), Power(Sinh(x), Power(0.98, 4.24))))), (Min(Sinh(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24)))), x) + (Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))) + Power(Min(Min(Sinh(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24)))), x), sin(Min(Power(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))), 0.98), Power(Sinh(x), Power(0.98, 4.24))))), Power(0.98, 4.24))))) / Power(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))), 0.98)), Power(Sinh(Max(Min(Min(Sinh(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24)))), x), sin(Min(Power(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))), 0.98), Power(Sinh(x), Power(0.98, 4.24))))), (sin(Exp(Power((Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))) + Power(Min(Min(Sinh(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24)))), x), sin(Min(Power(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))), 0.98), Power(Sinh(x), Power(0.98, 4.24))))), Power(0.98, 4.24))), Max(Sinh(x), Power(0.98, 4.24))))) / (Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))) + Power(Min(Min(Sinh(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24)))), x), sin(Min(Power(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))), 0.98), Power(Sinh(x), Power(0.98, 4.24))))), Power(0.98, 4.24)))))), sin((Min(Sinh(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24)))), x) + (Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))) + Power(Min(Min(Sinh(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24)))), x), sin(Min(Power(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))), 0.98), Power(Sinh(x), Power(0.98, 4.24))))), Power(0.98, 4.24))))))), sin((Min(Sinh(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24)))), x) + (Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))) + Power(Min(Min(Sinh(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24)))), x), sin(Min(Power(Min(Max(Sinh(x), Power(0.98, 4.24)), Power(Sinh(x), Power(0.98, 4.24))), 0.98), Power(Sinh(x), Power(0.98, 4.24))))), Power(0.98, 4.24))))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14718s | Generación: 83 | Evaluaciones Totales: 20024750550
+Precisión Alcanzada: 75.19%
+Fórmula Candidata:
+f(u, v) = Tanh(Sinh((u + Sinh(Sinh(v)))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14718s | Generación: 91 | Evaluaciones Totales: 20024760150
+Precisión Alcanzada: 80.68%
+Fórmula Candidata:
+f(u, v) = Tanh((Sinh(u) + Sinh(Sinh(v))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14718s | Generación: 104 | Evaluaciones Totales: 20024775750
+Precisión Alcanzada: 83.06%
+Fórmula Candidata:
+f(u, v) = Tanh((Sinh(v) + Sinh(Sinh(u))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14718s | Generación: 114 | Evaluaciones Totales: 20024787750
+Precisión Alcanzada: 90.62%
+Fórmula Candidata:
+f(u, v) = Tanh((Sinh(Sinh(v)) + Sinh(Sinh(u))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Sucesión de Fibonacci y Ley Cerrada de Binet F(n)
+Rama: Ecuaciones en Diferencias Finitas y Razón Áurea
+Tiempo: T+14754s | Generación: 305 | Evaluaciones Totales: 20062699950
+Precisión Alcanzada: 100.00%
+Fórmula Candidata:
+f(n) = Modulo(Floor(Cosh((2.00 * (sin(-0.24) * n)))), Cosh((2.00 * (sin(-0.24) * n))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+14758s | Generación: 562 | Evaluaciones Totales: 20072415450
+Precisión Alcanzada: 78.34%
+Fórmula Candidata:
+f(x) = (sin(sin((Exp(1.14) * x))) * 1.14)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+14758s | Generación: 592 | Evaluaciones Totales: 20072482950
+Precisión Alcanzada: 82.57%
+Fórmula Candidata:
+f(x) = (sin(sin((Exp(1.13) * x))) * 1.13)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+14759s | Generación: 1280 | Evaluaciones Totales: 20074030950
+Precisión Alcanzada: 94.27%
+Fórmula Candidata:
+f(x) = Sinh(sin(sin(((Tanh(Tanh(Min(Tanh(sin(0.22)), sin(sqrt(sin(Exp(1.12))))))) * Tanh(Min(Tanh(sin(0.22)), sin(sqrt(sin(Exp(1.12))))))) + (Exp(1.12) * x)))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14765s | Generación: 125 | Evaluaciones Totales: 20082550950
+Precisión Alcanzada: 75.19%
+Fórmula Candidata:
+f(u, v) = Tanh(Sinh((Sinh(Sinh(v)) + u)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14765s | Generación: 216 | Evaluaciones Totales: 20082660150
+Precisión Alcanzada: 82.08%
+Fórmula Candidata:
+f(u, v) = Tanh(Sinh((Max(Sinh(Tanh(Floor(u))), v) + u)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14766s | Generación: 932 | Evaluaciones Totales: 20083519350
+Precisión Alcanzada: 91.63%
+Fórmula Candidata:
+f(u, v) = Tanh(Max(Floor(u), Sinh((Max(Sinh(Sinh(Modulo(v, Floor(u)))), v) + u))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+14798s | Generación: 3016 | Evaluaciones Totales: 20135686950
+Precisión Alcanzada: 80.60%
+Fórmula Candidata:
+f(x) = Max(Modulo(Power((2.00 / Floor(0.38)), 0.38), Floor(0.38)), (Tanh(Ln(x)) / (-0.32 / Sinh(x))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14800s | Generación: 97 | Evaluaciones Totales: 20140267350
+Precisión Alcanzada: 75.19%
+Fórmula Candidata:
+f(u, v) = Tanh(Sinh((Sinh(Sinh(v)) + u)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14801s | Generación: 226 | Evaluaciones Totales: 20140422150
+Precisión Alcanzada: 77.56%
+Fórmula Candidata:
+f(u, v) = Tanh((Sinh(Sinh(u)) + v))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14801s | Generación: 384 | Evaluaciones Totales: 20140611750
+Precisión Alcanzada: 80.45%
+Fórmula Candidata:
+f(u, v) = Tanh((Sinh(Sinh(Sinh(sin(Sinh(u))))) + v))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+14801s | Generación: 888 | Evaluaciones Totales: 20141216550
+Precisión Alcanzada: 90.62%
+Fórmula Candidata:
+f(u, v) = Tanh((Sinh(Sinh(u)) + Sinh(Sinh(v))))
+--------------------------------------------------------------------------------
+
