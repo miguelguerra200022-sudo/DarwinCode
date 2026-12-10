@@ -5052,3 +5052,75 @@ Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✓ ✗ ✗ ✗ ✓ �
 Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
 --------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+814s
+Generación: 507212 | Evaluaciones Totales: 1521636000
+Dígitos Analizados: 20 | Aciertos Totales: 10/20 (50.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 8 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = BitwiseOr(BitwiseXor(Modulo(10.16, n), BitwiseOr(sqrt(BitwiseXor((4.21 - BitwiseOr(ModPow(BitwiseXor(BitwiseAnd(((ModPow(10.16, n, 997.12) * 3.14) + (ModPow(10.16, n, 997.12) * 3.14)), 9.66), 3.14), ModPow(10.16, n, 997.12), BitwiseOr(997.12, n)), ModPow(10.16, n, 997.12))), 9.66)), n)), (ModPow(10.16, n, 997.12) * 3.14))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 7, 3, 3, 9, 5, 9, 5, 7, 7, 3, 3, 1]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✓ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✓ ✗ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+815s
+Generación: 507785 | Evaluaciones Totales: 1523355000
+Dígitos Analizados: 20 | Aciertos Totales: 11/20 (55.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 9 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = BitwiseOr(BitwiseXor(Modulo(10.27, n), BitwiseOr(BitwiseOr(Modulo(10.27, n), sqrt(BitwiseXor(Max(n, BitwiseOr(ModPow(BitwiseXor(Power(Modulo(10.27, n), ModPow(10.09, n, 997.12)), 3.14), ModPow(10.09, n, 997.12), BitwiseOr(997.12, n)), ModPow(10.09, n, 997.12))), 9.66))), n)), (ModPow(10.09, n, 997.12) * 3.14))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 5, 5, 3, 1, 5, 9, 9, 7, 3, 3, 9, 1]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✗ ✗ ✗ ✓ ✗ ✗ ✓ ✗ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+815s
+Generación: 507788 | Evaluaciones Totales: 1523364000
+Dígitos Analizados: 20 | Aciertos Totales: 13/20 (65.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 10 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = BitwiseOr(BitwiseXor(Modulo(10.27, n), BitwiseOr(BitwiseOr(Modulo(10.27, n), sqrt(BitwiseXor(Max(n, BitwiseOr(ModPow(BitwiseXor(Power(Modulo(10.27, n), ModPow(10.09, n, 997.12)), 3.14), ModPow(10.09, n, 997.12), BitwiseOr(997.12, n)), ModPow(10.09, n, 997.12))), 2.00))), n)), (ModPow(10.09, n, 997.12) * 3.14))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 3, 1, 5, 9, 9, 7, 2, 3, 9, 1]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✗ ✗ ✓ ✗ ✓ ✓ ✗ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+831s
+Generación: 516187 | Evaluaciones Totales: 1548561000
+Dígitos Analizados: 20 | Aciertos Totales: 14/20 (70.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 11 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = BitwiseOr(BitwiseXor(ModPow(Modulo(10.27, n), (Max(n, BitwiseOr(ModPow(BitwiseXor(Power(Modulo(10.27, n), ModPow(10.09, n, 997.12)), 3.14), ModPow(10.09, n, 997.12), BitwiseOr(997.12, n)), ModPow(10.09, n, 997.12))) - 2.00), sqrt(BitwiseOr(ModPow(BitwiseXor(Power(Modulo(10.27, n), ModPow(10.09, n, 997.12)), 3.14), ModPow(10.09, n, 997.12), BitwiseOr(997.12, n)), ModPow(10.09, n, 997.12)))), BitwiseOr(BitwiseOr(ModPow(BitwiseXor(Modulo(10.27, n), sqrt((Max(n, BitwiseOr(ModPow(BitwiseXor(Power(Modulo(10.27, n), ModPow(10.09, n, 997.12)), 3.14), ModPow(10.09, n, 997.12), BitwiseOr(997.12, n)), ModPow(10.09, n, 997.12))) - 2.00))), (Max(n, BitwiseOr(ModPow(BitwiseXor(Power(Modulo(10.27, n), ModPow(10.09, n, 997.12)), 3.14), ModPow(10.09, n, 997.12), BitwiseOr(997.12, n)), ModPow(10.09, n, 997.12))) - 2.00), ModPow(10.09, n, 997.12)), sqrt((Max(n, BitwiseOr(ModPow(BitwiseXor(Power(Modulo(10.27, n), ModPow(10.09, n, 997.12)), 3.14), ModPow(10.09, n, 997.12), BitwiseOr(997.12, n)), ModPow(10.09, n, 997.12))) - 2.00))), n)), (ModPow(10.09, n, 997.12) * 3.14))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 9, 5, 9, 9, 6, 2, 3, 5, 9]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✗ ✓ ✗ ✓ ✓ ✗ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
