@@ -1552301,3 +1552301,183 @@ Fórmula Candidata:
 f(u, v) = Tanh((Sinh(Sinh(v)) + Sinh(Sinh(u))))
 --------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Particiones de Enteros p(n) (Hardy-Ramanujan-Rademacher)
+Rama: Combinatoria Avanzada y Formas Modulares
+Tiempo: T+13520s | Generación: 3892 | Evaluaciones Totales: 23236205550
+Precisión Alcanzada: 100.00%
+Fórmula Candidata:
+f(n) = Ceil(Min(Max(BitwiseOr(BitwiseOr((Ceil(Ceil(Max(n, BitwiseAnd(-2.69, Ceil(Power(-1.44, n)))))) - n), Max(abs(n), Power(-1.44, n))), Max(n, BitwiseAnd(-2.69, Ceil(Power(-1.44, n))))), -1.44), (Max(BitwiseAnd(Ceil(Power(-1.44, n)), BitwiseOr((Ceil(Ceil(Max(n, BitwiseAnd(-2.69, Ceil(Power(-1.44, n)))))) - n), Max(abs(n), Power(-1.44, n)))), Max(n, BitwiseAnd(-2.69, Ceil(Power(-1.44, n))))) - -3.30)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Sucesión de Fibonacci y Ley Cerrada de Binet F(n)
+Rama: Ecuaciones en Diferencias Finitas y Razón Áurea
+Tiempo: T+13529s | Generación: 445 | Evaluaciones Totales: 23245917150
+Precisión Alcanzada: 100.00%
+Fórmula Candidata:
+f(n) = ModPow((BitwiseAnd(Ln(Power(-1.52, n)), Cosh(sin(Ln(n)))) - n), sin(Ln(n)), Power(-1.52, n))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+13533s | Generación: 248 | Evaluaciones Totales: 23254674150
+Precisión Alcanzada: 79.06%
+Fórmula Candidata:
+f(x) = sin((sin((Exp(x) * (1.03 * sin(Exp(x))))) * ((((sin(Exp(x)) * (sin(sin((Exp(x) * (1.03 * sin(Exp(x)))))) * (1.03 * sin(Exp(x))))) * (sin(sin((Exp(x) * (1.03 * sin(Exp(x)))))) * (1.03 * sin(Exp(x))))) * Exp(x)) * (1.03 * sin(Exp(x))))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+13541s | Generación: 293 | Evaluaciones Totales: 23265717750
+Precisión Alcanzada: 75.33%
+Fórmula Candidata:
+f(u, v) = Min(Sinh(sin(sin((Sinh(u) + v)))), sin((Sinh(u) + v)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+13541s | Generación: 458 | Evaluaciones Totales: 23265915750
+Precisión Alcanzada: 82.05%
+Fórmula Candidata:
+f(u, v) = sin(Sinh(Sinh(sin(sin((Sinh(Sinh(u)) + v))))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Sucesión de Fibonacci y Ley Cerrada de Binet F(n)
+Rama: Ecuaciones en Diferencias Finitas y Razón Áurea
+Tiempo: T+13564s | Generación: 520 | Evaluaciones Totales: 23303802150
+Precisión Alcanzada: 100.00%
+Fórmula Candidata:
+f(n) = Modulo(Floor(Cosh((n / 2.12))), Cosh((n / 2.12)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+13568s | Generación: 1041 | Evaluaciones Totales: 23314208400
+Precisión Alcanzada: 75.46%
+Fórmula Candidata:
+f(x) = Sinh(Power(Sinh(Min(Min(Min(cos(Sinh(sqrt(x))), Sinh(sqrt(x))), Power(Sinh(Sinh(Min(sin(Sinh(Sinh(sqrt(x)))), Sinh(cos(Sinh(Sinh(sqrt(x)))))))), Sinh(Sinh(cos(Sinh(Sinh(sqrt(x)))))))), Sinh(Sinh(Min(sin(Sinh(Sinh(sqrt(x)))), Sinh(cos(Sinh(Sinh(sqrt(x)))))))))), Tanh(Power(cos(Sinh(Sinh(sqrt(x)))), Sinh(Sinh(cos(Sinh(Sinh(sqrt(x))))))))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+13579s | Generación: 49 | Evaluaciones Totales: 23323174950
+Precisión Alcanzada: 75.19%
+Fórmula Candidata:
+f(u, v) = Tanh(Sinh((Sinh(Sinh(v)) + u)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+13579s | Generación: 131 | Evaluaciones Totales: 23323273350
+Precisión Alcanzada: 77.33%
+Fórmula Candidata:
+f(u, v) = Min(0.89, Tanh(Sinh((Sinh(Sinh(v)) + u))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+13580s | Generación: 542 | Evaluaciones Totales: 23323766550
+Precisión Alcanzada: 83.76%
+Fórmula Candidata:
+f(u, v) = Min(0.88, Tanh(Sinh((Max(v, Floor(u)) + u))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+13580s | Generación: 557 | Evaluaciones Totales: 23323784550
+Precisión Alcanzada: 85.79%
+Fórmula Candidata:
+f(u, v) = Min(0.88, Tanh(Sinh(Min((Sinh(Max(v, Floor(u))) + u), (Sinh(Max(v, Floor(u))) + u)))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+13580s | Generación: 592 | Evaluaciones Totales: 23323826550
+Precisión Alcanzada: 88.34%
+Fórmula Candidata:
+f(u, v) = Min(0.88, Tanh(Sinh(Min((Sinh(Max(Sinh(v), Floor(u))) + u), (Sinh(Max(Sinh(v), Floor(u))) + u)))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+13610s | Generación: 1514 | Evaluaciones Totales: 23373022650
+Precisión Alcanzada: 77.31%
+Fórmula Candidata:
+f(x) = Max((cos(Max(Power(Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)))), Power(Power(Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)))), Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))))), Power(Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)))), Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))))))), Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))) / Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Power((Power((cos(Max(Power(Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)))), Power(Power(Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)))), Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))))), Power(Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)))), Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))))))), Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))) / Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Power(x, x)) / Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Max(Power(Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)))), Power(Power(Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)))), Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))))), Power(Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)))), Power(Power(Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))), Sinh(Power(x, x))), Power(Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x))))))), Power(Min(Power((1.09 * Power(x, x)), Sinh(Power(x, x))), Sinh(Power(x, x))), x)))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Dinámica Caótica No-Lineal (Mapa Logístico x_{n+1} = 3.8 x (1-x))
+Rama: Sistemas Dinámicos No-Lineales y Teoría del Caos
+Tiempo: T+13611s | Generación: 2139 | Evaluaciones Totales: 23374428900
+Precisión Alcanzada: 86.88%
+Fórmula Candidata:
+f(x) = Max(Min((Power((cos(Max(Power(Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x)))), Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)))), Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x)))), Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))))), Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x)))), Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))))))), Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))) / Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Power(x, x)) / Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), x), Sinh(Power(Power((Power((cos(Max(Power(Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x)))), Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)))), Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x)))), Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))))), Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x)))), Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))))))), Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))) / Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Power(x, x)) / Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Power((1.08 * Power(x, x)), x)), Max(Power(Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x)))), Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)))), Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x)))), Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))))), Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Power(Power(Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))), Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x)))), Power(Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)), Sinh(Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x))))))), Power(Min(Power((1.08 * Power(x, x)), x), Sinh(Power(x, x))), x)))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+13618s | Generación: 29 | Evaluaciones Totales: 23380900950
+Precisión Alcanzada: 75.20%
+Fórmula Candidata:
+f(u, v) = (1.07 * Tanh((v + u)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+13618s | Generación: 272 | Evaluaciones Totales: 23381192550
+Precisión Alcanzada: 83.27%
+Fórmula Candidata:
+f(u, v) = (1.03 * Tanh((Sinh(Sinh(u)) + v)))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Composición Relativista de Velocidades w = (u + v) / (1 + u*v)
+Rama: Física Teórica y Cinemática Relativista (c = 1)
+Tiempo: T+13619s | Generación: 1260 | Evaluaciones Totales: 23382378150
+Precisión Alcanzada: 90.98%
+Fórmula Candidata:
+f(u, v) = Max(Tanh((Sinh(Sinh(Sinh(Sinh(Tanh(Sinh(u)))))) + v)), (Power(Max(Tanh(sin(Sinh(u))), u), Sinh(Sinh(Sinh(Sinh(Tanh(Sinh(u))))))) * Tanh((Sinh(Sinh(Sinh(Sinh(Tanh(Sinh(u)))))) + v))))
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+📈 HITO DE APROXIMACIÓN CIENTÍFICA
+Reto: Números de Catalan C(n) en Combinatoria Enumerativa
+Rama: Combinatoria Algebraica y Topología Discreta (OEIS A000108)
+Tiempo: T+13639s | Generación: 2744 | Evaluaciones Totales: 23415320550
+Precisión Alcanzada: 100.00%
+Fórmula Candidata:
+f(n) = BitwiseOr(BitwiseXor(abs(Max(BitwiseXor((sqrt(Max(sqrt(Cosh(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))))), sqrt(BitwiseOr(BitwiseXor(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))), sqrt((Sinh(n) - 2.10))), Sinh(n))))) / BitwiseXor(Ceil(sqrt(BitwiseOr(BitwiseXor(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))), sqrt((Sinh(n) - 2.10))), Sinh(n)))), ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)))), BitwiseXor(Ceil(sqrt(BitwiseOr(BitwiseXor(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))), sqrt((Sinh(n) - 2.10))), Sinh(n)))), ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)))), sqrt((Sinh(n) - 2.10)))), ModPow(sqrt(Max(sqrt(Cosh(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))))), sqrt(BitwiseOr(BitwiseXor(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))), sqrt((Sinh(n) - 2.10))), Sinh(n))))), (Sinh(n) - 2.10), n)), (Max(BitwiseXor((sqrt(Max(sqrt(Cosh(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))))), sqrt(BitwiseOr(BitwiseXor(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))), sqrt((Sinh(n) - 2.10))), Sinh(n))))) / BitwiseXor(Ceil(sqrt(BitwiseOr(BitwiseXor(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))), sqrt((Sinh(n) - 2.10))), Sinh(n)))), ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)))), BitwiseXor(Ceil(sqrt(BitwiseOr(BitwiseXor(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))), sqrt((Sinh(n) - 2.10))), Sinh(n)))), ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)))), sqrt((Sinh(n) - 2.10))) + ModPow(sqrt(Max(sqrt(Cosh(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))))), sqrt(BitwiseOr(BitwiseXor(BitwiseOr(ModPow(ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n)), n, Sinh(n)), ModPow(2.10, sqrt((Sinh(n) - 2.10)), Sinh(n))), sqrt((Sinh(n) - 2.10))), Sinh(n))))), (Sinh(n) - 2.10), n)))
+--------------------------------------------------------------------------------
+
