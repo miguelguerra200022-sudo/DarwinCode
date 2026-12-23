@@ -8580,3 +8580,21 @@ Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ �
 Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
 --------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+3766s
+Generación: 1989724 | Evaluaciones Totales: 5969172000
+Dígitos Analizados: 20 | Aciertos Totales: 15/20 (75.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 15 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = BitwiseOr((BitwiseAnd(BitwiseXor(BitwiseOr(BitwiseOr((9.55 * ModPow(Ln(Exp(BitwiseOr(Sinh(n), ModPow(9.55, n, 996.71)))), Sinh(n), ModPow(9.55, n, 996.71))), Ln(Exp(BitwiseOr(Sinh(n), ModPow(9.55, n, 996.71))))), (ModPow(9.55, n, 996.71) * 3.06)), Modulo(BitwiseOr(BitwiseOr((9.55 * ModPow(Ln(Exp(BitwiseOr(Sinh(n), ModPow(9.55, n, 996.71)))), Sinh(n), ModPow(9.55, n, 996.71))), Ln(Exp(BitwiseOr(Sinh(n), ModPow(9.55, n, 996.71))))), (ModPow(9.55, n, 996.71) * 3.06)), 996.71)), 3.06) - BitwiseAnd(Modulo(BitwiseOr((9.55 * ModPow(Ln(Exp(BitwiseOr(Sinh(n), ModPow(9.55, n, 996.71)))), Sinh(n), ModPow(9.55, n, 996.71))), Ln(Exp(BitwiseOr(Sinh(n), ModPow(9.55, n, 996.71))))), ModPow(Ln(Exp(BitwiseOr(Sinh(n), ModPow(9.55, n, 996.71)))), Sinh(n), ModPow(9.55, n, 996.71))), 996.71)), Modulo(BitwiseOr(BitwiseOr((9.55 * ModPow(Ln(Exp(BitwiseOr(Sinh(n), ModPow(9.55, n, 996.71)))), Sinh(n), ModPow(9.55, n, 996.71))), Ln(Exp(BitwiseOr(Sinh(n), ModPow(9.55, n, 996.71))))), (ModPow(9.55, n, 996.71) * 3.06)), 996.71))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 4, 9, 1, 1, 9]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✗ ✗ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
