@@ -10272,3 +10272,21 @@ Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ �
 Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
 --------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+220s
+Generación: 106407 | Evaluaciones Totales: 319221000
+Dígitos Analizados: 20 | Aciertos Totales: 17/20 (85.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 15 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = BitwiseOr(Min(BitwiseAnd(BitwiseXor(Floor((ModPow(9.74, n, 996.21) * 3.14)), ModPow(ModPow(Min(Min(996.21, BitwiseXor((ModPow(9.74, n, 996.21) * 3.14), 0.87)), BitwiseOr((ModPow(9.74, n, 996.21) * 3.14), Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74))), 3.14, Power(Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74), n)), 996.21, (ModPow(9.74, n, 996.21) * 3.14))), (ModPow(9.74, n, 996.21) * 3.14)), Floor((ModPow(9.74, n, 996.21) * 3.14))), Min(Max(BitwiseXor(ModPow(ModPow(ModPow(Min(Min(996.21, BitwiseXor((ModPow(9.74, n, 996.21) * 3.14), 0.87)), BitwiseOr((ModPow(9.74, n, 996.21) * 3.14), Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74))), 3.14, Power(Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74), n)), 996.21, (ModPow(9.74, n, 996.21) * 3.14)), ModPow(ModPow(Min(Min(996.21, BitwiseXor((ModPow(9.74, n, 996.21) * 3.14), 0.87)), BitwiseOr((ModPow(9.74, n, 996.21) * 3.14), Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74))), 3.14, Power(Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74), n)), 996.21, (ModPow(9.74, n, 996.21) * 3.14)), Ceil(Max(Max((0.87 * ModPow(ModPow(Min(Min(996.21, BitwiseXor((ModPow(9.74, n, 996.21) * 3.14), 0.87)), BitwiseOr((ModPow(9.74, n, 996.21) * 3.14), Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74))), 3.14, Power(Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74), n)), 996.21, (ModPow(9.74, n, 996.21) * 3.14))), n), Power(Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74), n)))), Max(Max((0.87 * ModPow(ModPow(Min(Min(996.21, BitwiseXor((ModPow(9.74, n, 996.21) * 3.14), 0.87)), BitwiseOr((ModPow(9.74, n, 996.21) * 3.14), Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74))), 3.14, Power(Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74), n)), 996.21, (ModPow(9.74, n, 996.21) * 3.14))), n), Power(Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74), n))), Ceil(Max(Max((0.87 * ModPow(ModPow(Min(Min(996.21, BitwiseXor((ModPow(9.74, n, 996.21) * 3.14), 0.87)), BitwiseOr((ModPow(9.74, n, 996.21) * 3.14), Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74))), 3.14, Power(Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74), n)), 996.21, (ModPow(9.74, n, 996.21) * 3.14))), n), Power(Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74), n)))), Power(BitwiseOr(Modulo((ModPow(9.74, n, 996.21) * 3.14), 9.74), ModPow(9.74, n, 996.21)), 3.14)))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 5, 6, 3, 3, 4]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✓ ✗ ✓
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
