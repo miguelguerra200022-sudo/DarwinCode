@@ -10362,3 +10362,129 @@ Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✗ �
 Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
 --------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+0s
+Generación: 1 | Evaluaciones Totales: 3000
+Dígitos Analizados: 20 | Aciertos Totales: 5/20 (25.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 3 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = Modulo(Floor((ModPow(10.00, n, 997.00) * 3.14)), 10.00)
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 9, 4, 2, 8, 2, 7, 4, 8, 7, 4, 4, 9, 3, 9, 8, 0, 7]
+Aciertos             : ✓ ✓ ✓ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✓ ✓ ✗ ✗ ✗ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+0s
+Generación: 308 | Evaluaciones Totales: 924000
+Dígitos Analizados: 20 | Aciertos Totales: 7/20 (35.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 4 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = BitwiseOr((ModPow(10.00, n, 997.00) * 3.14), n)
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 4, 3, 0, 7, 5, 3, 8, 9, 4, 3, 9, 7, 9, 9, 0, 9]
+Aciertos             : ✓ ✓ ✓ ✓ ✗ ✗ ✗ ✗ ✓ ✓ ✗ ✗ ✗ ✗ ✓ ✗ ✗ ✗ ✗ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+0s
+Generación: 391 | Evaluaciones Totales: 1173000
+Dígitos Analizados: 20 | Aciertos Totales: 7/20 (35.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 5 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = Modulo(BitwiseOr((ModPow(9.80, n, 997.23) * 3.14), n), Modulo((Factorial(9.80) * 3.14), 997.23))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 2, 0, 6, 4, 4, 1, 3, 3, 3, 0, 4, 0, 2, 1, 4]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✓ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✓
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+1s
+Generación: 1308 | Evaluaciones Totales: 3924000
+Dígitos Analizados: 20 | Aciertos Totales: 9/20 (45.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 6 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = Modulo(BitwiseOr((ModPow(10.05, n, 996.98) * 3.14), n), Modulo(Max(9.85, (Factorial(Factorial(Modulo(Modulo((ModPow(10.05, n, 996.98) * 3.14), 996.98), BitwiseOr((ModPow(10.05, n, 996.98) * 3.14), n)))) * 3.14)), 996.98))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 0, 7, 7, 3, 4, 6, 8, 5, 9, 3, 0, 5, 7, 5]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✗ ✓ ✗ ✗ ✗ ✗ ✓ ✓ ✗ ✗ ✗ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+4s
+Generación: 2875 | Evaluaciones Totales: 8625000
+Dígitos Analizados: 20 | Aciertos Totales: 10/20 (50.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 7 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = Modulo(Modulo(BitwiseOr((ModPow(10.21, n, 997.19) * 3.14), n), Modulo(Max(9.85, Factorial(Floor(sqrt(Modulo(Modulo((ModPow(10.21, n, 997.19) * 3.14), 997.19), BitwiseOr((ModPow(10.21, n, 997.19) * 3.14), n)))))), 997.19)), Modulo((ModPow(10.21, n, 997.19) * 3.14), 997.19))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 4, 5, 8, 4, 7, 8, 3, 0, 3, 1, 4, 8, 5]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✓ ✗ ✗ ✗ ✗ ✗ ✗ ✓ ✗ ✗ ✓ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+17s
+Generación: 9766 | Evaluaciones Totales: 29298000
+Dígitos Analizados: 20 | Aciertos Totales: 10/20 (50.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 8 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = Gcd(Modulo(BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n), Modulo(Max(9.85, Factorial(Floor(sqrt(Modulo(Modulo(Floor((ModPow(10.21, n, 996.51) * 3.14)), 996.51), BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n)))))), 996.51)), Modulo(Modulo(BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n), Modulo(Max(9.85, Factorial(Floor(sqrt(Modulo(Modulo(Floor((ModPow(10.21, n, 996.51) * 3.14)), 996.51), BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n)))))), 996.51)), Floor((ModPow(10.21, n, 996.51) * 3.14))))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 2, 3, 2, 2, 8, 8, 4, 1, 0, 3, 3, 5]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✓ ✗ ✗ ✗ ✗ ✗ ✗ ✗ ✓ ✗ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+🎯 NUEVO RÉCORD DESCUBIERTO | T+48s
+Generación: 22767 | Evaluaciones Totales: 68301000
+Dígitos Analizados: 20 | Aciertos Totales: 11/20 (55.0%)
+RÉCORD DE DÍGITOS CONSECUTIVOS EXACTOS: 10 dígitos desde n=0!
+
+Fórmula del Circuito Descubierto por DarwinCode:
+d_n = Gcd(Modulo(BitwiseOr(n, Modulo(BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n), 996.51)), Modulo((Max(9.87, Factorial(Floor(sqrt(BitwiseOr(Modulo(BitwiseAnd(Floor(Modulo((ModPow(10.21, n, 996.51) * 3.14), BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n))), Modulo(BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n), 996.51)), BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n)), 9.87))))) + 9.87), 996.51)), Min(Max(Floor(sqrt(BitwiseOr(Modulo(BitwiseAnd(Floor(Modulo((ModPow(10.21, n, 996.51) * 3.14), BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n))), Modulo(BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n), 996.51)), BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n)), 9.87))), Modulo(BitwiseOr(n, Modulo(BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n), 996.51)), Modulo((Max(9.87, Factorial(Floor(sqrt(BitwiseOr(Modulo(BitwiseAnd(Floor(Modulo((ModPow(10.21, n, 996.51) * 3.14), BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n))), Modulo(BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n), 996.51)), BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n)), 9.87))))) + 9.87), 996.51))), Floor(Modulo((ModPow(10.21, n, 996.51) * 3.14), BitwiseOr((ModPow(10.21, n, 996.51) * 3.14), n)))))
+
+Comparación y Validación Matemática (Primeros 20 términos):
+n                    : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Pi Canónico (Machin) : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Spigot Entero (R&W)  : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4]
+Fórmula DarwinCode   : [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 2, 5, 7, 6, 8, 1, 2, 9, 4, 5]
+Aciertos             : ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✗ ✗ ✗ ✗ ✗ ✓ ✗ ✗ ✗
+Estado de Verificación: 100% CERO DERIVA FLOAT (Matemáticamente Exacto)
+--------------------------------------------------------------------------------
+
